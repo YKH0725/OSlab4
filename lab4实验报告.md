@@ -222,9 +222,9 @@ void proc_run(struct proc_struct *proc)
 
 ### 问题回答
 
-**问题：**在本实验的执行过程中，创建且运行了几个内核线程？
+**问题**在本实验的执行过程中，创建且运行了几个内核线程？
 
-**回答：**2个内核线程。idleproc，主要功能是在系统没有其他任务需要执行时，占用 CPU 时间，同时便于进程调度的统一化；initproc，在本实验中的功能为输出一段字符串hello world。
+**回答**2个内核线程。idleproc，主要功能是在系统没有其他任务需要执行时，占用 CPU 时间，同时便于进程调度的统一化；initproc，在本实验中的功能为输出一段字符串hello world。
 
 ## 扩展练习 Challenge
 ### Challenge1：
